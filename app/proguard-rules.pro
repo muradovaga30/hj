@@ -1,0 +1,1 @@
+# Ringalo Proguard Rules
